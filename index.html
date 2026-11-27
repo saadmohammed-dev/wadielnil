@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="الموقع الرسمي لجامعة وادي النيل: الكليات والأخبار والقبول.">
+  <title>الرئيسية | جامعة وادي النيل</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="شعار جامعة وادي النيل" width="46" height="46">
+        <span>جامعة وادي النيل</span>
+      </a>
+
+      <nav id="mainNav" class="main-nav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">الرئيسية</a></li>
+          <li><a href="about.html">عن الجامعة</a></li>
+          <li><a href="colleges.html">الكليات</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="تبديل الوضع الفاتح والداكن">☾</button>
+        <button id="menuToggle" class="icon-btn menu-btn" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mainNav">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- السلايدر -->
+    <section class="hero" aria-label="أبرز أخبار الجامعة">
+      <div class="slider" id="slider">
+        <div class="slide active">
+          <img src="images/slide-1.svg" alt="مبنى الجامعة الرئيسي على ضفة النيل">
+          <div class="slide-caption">
+            <p class="slide-title">التسجيل مفتوح للعام الدراسي الجديد</p>
+            <p>اختر كليتك وابدأ رحلتك الأكاديمية معنا.</p>
+            <a class="btn btn-gold" href="colleges.html">استعرض الكليات</a>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="images/slide-2.svg" alt="مكتبة الجامعة المركزية">
+          <div class="slide-caption">
+            <p class="slide-title">مكتبة رقمية مفتوحة على مدار الساعة</p>
+            <p>أكثر من 200 ألف مرجع عربي وأجنبي بين يديك.</p>
+            <a class="btn btn-gold" href="about.html">تعرّف علينا</a>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="images/slide-3.svg" alt="ساحة الأنشطة الطلابية">
+          <div class="slide-caption">
+            <p class="slide-title">حياة جامعية مليئة بالأنشطة</p>
+            <p>فرق رياضية وأندية علمية ومعارض سنوية للمشروعات.</p>
+            <a class="btn btn-gold" href="contact.html">تواصل معنا</a>
+          </div>
+        </div>
+
+        <button class="slider-btn prev" id="sliderPrev" type="button" aria-label="الشريحة السابقة">›</button>
+        <button class="slider-btn next" id="sliderNext" type="button" aria-label="الشريحة التالية">‹</button>
+        <div class="slider-dots" id="sliderDots" aria-label="اختيار الشريحة"></div>
+      </div>
+    </section>
+
+    <!-- مقدمة + اقرأ المزيد -->
+    <section class="section container intro">
+      <div class="intro-text">
+        <h1>مرحبًا بكم في جامعة وادي النيل</h1>
+        <p>نؤمن أن التعليم الجيد يبدأ بطالب يسأل ويجرّب. لذلك بنينا في جامعتنا معامل مفتوحة، وبرامج تدريب داخل الشركات، وأساتذة يعرفون طلابهم بالاسم.</p>
+        <div id="moreText" class="more-text" hidden>
+          <p>تضم الجامعة ثماني كليات تغطي الحاسبات والهندسة والطب والصيدلة والأعمال والآداب والحقوق والعلوم، وتقدّم برامج بنظام الساعات المعتمدة تتيح للطالب اختيار مساره.</p>
+          <p>يحصل كل طالب في سنته الأخيرة على فرصة تدريب ميداني مع أحد شركائنا من الشركات والمستشفيات والمؤسسات، ليخرج إلى سوق العمل بخبرة حقيقية.</p>
+        </div>
+        <button id="readMoreBtn" class="btn btn-outline" type="button" aria-expanded="false" aria-controls="moreText">اقرأ المزيد</button>
+      </div>
+      <img class="intro-img" src="images/about-campus.svg" alt="مخطط ساحة الجامعة الرئيسية" width="560" height="380">
+    </section>
+
+    <!-- العدادات -->
+    <section class="stats" aria-label="الجامعة بالأرقام">
+      <div class="container stats-grid">
+        <div class="stat"><span class="stat-num" data-target="25000">0</span><span class="stat-label">طالب وطالبة</span></div>
+        <div class="stat"><span class="stat-num" data-target="8">0</span><span class="stat-label">كليات</span></div>
+        <div class="stat"><span class="stat-num" data-target="120">0</span><span class="stat-label">برنامج دراسي</span></div>
+        <div class="stat"><span class="stat-num" data-target="60000">0</span><span class="stat-label">خريج</span></div>
+      </div>
+    </section>
+
+    <!-- الكليات -->
+    <section class="section container">
+      <div class="section-head">
+        <h2>من كلياتنا</h2>
+        <a href="colleges.html" class="text-link">كل الكليات</a>
+      </div>
+      <div class="grid-3">
+        <article class="feature">
+          <img src="images/icon-it.svg" alt="" width="64" height="64">
+          <h3>كلية الحاسبات ونظم المعلومات</h3>
+          <p>برمجة، ذكاء اصطناعي، أمن سيبراني، ونظم معلومات إدارية.</p>
+          <a class="text-link" href="colleges.html">التفاصيل</a>
+        </article>
+        <article class="feature">
+          <img src="images/icon-business.svg" alt="" width="64" height="64">
+          <h3>كلية إدارة الأعمال</h3>
+          <p>محاسبة، تسويق، تمويل، وريادة أعمال مع حاضنة مشروعات.</p>
+          <a class="text-link" href="colleges.html">التفاصيل</a>
+        </article>
+        <article class="feature">
+          <img src="images/icon-medicine.svg" alt="" width="64" height="64">
+          <h3>كلية الطب</h3>
+          <p>مستشفى جامعي ومعامل محاكاة وتدريب إكلينيكي مبكر.</p>
+          <a class="text-link" href="colleges.html">التفاصيل</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- الأخبار -->
+    <section class="section container">
+      <div class="section-head">
+        <h2>آخر الأخبار</h2>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="images/news-1.svg" alt="طلاب أثناء مسابقة البرمجة" width="220" height="140">
+          <div>
+            <time datetime="2026-11-20">20 نوفمبر 2026</time>
+            <h3>فريق الحاسبات يحصد المركز الأول في مسابقة البرمجة الإقليمية</h3>
+            <p>تفوّق فريق من أربعة طلاب على 60 فريقًا من جامعات مصرية وعربية.</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="images/news-2.svg" alt="قافلة طبية مجانية" width="220" height="140">
+          <div>
+            <time datetime="2026-11-12">12 نوفمبر 2026</time>
+            <h3>قافلة طبية مجانية تخدم أكثر من ألفي مواطن</h3>
+            <p>بمشاركة أطباء وطلاب كليتي الطب والصيدلة في قرى المنوفية.</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="images/news-3.svg" alt="معرض مشروعات التخرج" width="220" height="140">
+          <div>
+            <time datetime="2026-11-03">3 نوفمبر 2026</time>
+            <h3>افتتاح معرض مشروعات التخرج السنوي</h3>
+            <p>أكثر من 150 مشروعًا في الهندسة والحاسبات والأعمال تُعرض للشركات الراعية.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">جامعة وادي النيل</p>
+        <p>جامعة أهلية تجمع بين التعليم التطبيقي والبحث العلمي منذ عام 1998.</p>
+      </div>
+      <div>
+        <p class="footer-title">روابط سريعة</p>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">عن الجامعة</a></li>
+          <li><a href="colleges.html">الكليات</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">العنوان</p>
+        <p>طريق الجامعة، شبين الكوم<br>محافظة المنوفية، مصر</p>
+        <p dir="ltr" class="ltr-right">info@nilevalley.edu.eg</p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 جامعة وادي النيل. مشروع تعليمي لمقرر برمجة الويب.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

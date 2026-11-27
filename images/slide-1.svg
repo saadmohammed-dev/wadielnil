@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 560" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fc8d1"/><stop offset="1" stop-color="#f3e2b3"/></linearGradient></defs>
+<rect width="1400" height="560" fill="url(#sky)"/>
+<circle cx="308" cy="168" r="50" fill="#fff3c4" opacity=".95"/>
+<rect x="476" y="235" width="476" height="168" fill="#12263a"/>
+<polygon points="464,235 714,157 964,235" fill="#d9a441"/>
+<rect x="483" y="252" width="14" height="151" fill="#fff" opacity=".85"/>
+<rect x="573" y="252" width="14" height="151" fill="#fff" opacity=".85"/>
+<rect x="662" y="252" width="14" height="151" fill="#fff" opacity=".85"/>
+<rect x="752" y="252" width="14" height="151" fill="#fff" opacity=".85"/>
+<rect x="841" y="252" width="14" height="151" fill="#fff" opacity=".85"/>
+<rect x="931" y="252" width="14" height="151" fill="#fff" opacity=".85"/>
+<rect x="458" y="397" width="512" height="12" fill="#d9a441"/>
+<rect y="403" width="1400" height="157" fill="#0e7c86"/>
+<path d="M0 415 Q175 407 350 415 T700 415 T1050 415 T1400 415" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<path d="M0 444 Q175 436 350 444 T700 444 T1050 444 T1400 444" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<path d="M0 473 Q175 465 350 473 T700 473 T1050 473 T1400 473" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<path d="M0 502 Q175 494 350 502 T700 502 T1050 502 T1400 502" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<path d="M0 531 Q175 523 350 531 T700 531 T1050 531 T1400 531" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+</svg>
